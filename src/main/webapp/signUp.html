@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Sign Up</title>
+</head>
+<style>
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 150px;
+	background-color: gray;
+	flex-direction: column;
+}
+
+form {
+	border: 2px solid black;
+	width: 300px;
+	height: 300px;
+	border-radius: 20px;
+	background-color: whitesmoke;
+}
+
+#form {
+	width: 230px;
+	height: 180px;
+	display: flex;
+	flex-direction: column;
+	padding: 3px 20px;
+	gap: 2px;
+}
+
+button {
+	padding: 5px;
+	border-radius: 10px;
+	cursor: pointer;
+	margin-left: 90px;
+}
+p{
+padding-left: 20px;
+}
+</style>
+<body>
+	<form action="sign">
+		<div id="form">
+			<label>Enter Name</label> <input type="text" placeholder="Enter name"
+				name="name"> <label>Enter email</label> <input type="text"
+				placeholder="Enter email" name="email"> <label>Enter
+				Mobile Number</label> <input type="text" placeholder="Enter Number"
+				name="number"> <label>Enter Password</label> <input
+				type="password" placeholder="Enter Password" name="password">
+		</div>
+		<button>SignUp</button>
+		<p>
+			Already Have an Account? <a href="login.html">Login Here</a>
+		</p>
+	</form>
+</body>
+</html>

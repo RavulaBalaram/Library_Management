@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Login</title>
+</head>
+<style>
+body {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding-top: 150px;
+	background-color: gray;
+	flex-direction: column;
+} 
+
+form {
+	border: 2px solid black;
+	width: 300px;
+	height: 250px;
+	border-radius: 20px;
+	background-color: whitesmoke;
+}
+
+#form {
+	width: 200px;
+	height: 100px;
+	display: flex;
+	flex-direction: column;
+	padding: 20px 30px;
+	gap:3px;
+}
+
+button {
+	padding: 5px;
+	border-radius: 10px;
+	cursor: pointer;
+	margin-left: 90px;
+	width: 70px;
+}
+p{
+padding: 20px 20px;
+
+}
+
+</style>
+<body>
+	<form action="login">
+		<div id="form">
+			<label>Enter UserName</label> <input type="text"
+				placeholder="Enter Username or email" name="email"  required="required"> <label>Enter
+				Password</label> <input type="password"  placeholder="Enter password"
+				name="password" required="required">
+		</div>
+		<button>Login</button>
+		<p>Don't have an account?<a href="signUp.html">Create account</a></p>
+	</form>
+</body>
+</html>
