@@ -19,7 +19,7 @@ import javax.servlet.http.HttpSession;
 public class UpdateConform extends HttpServlet{
 	
 	@Override
-	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		int id=Integer.parseInt(req.getParameter("id"));
 		String name=req.getParameter("nm");
 		String author=req.getParameter("at");

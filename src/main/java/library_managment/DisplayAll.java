@@ -19,6 +19,12 @@ public class DisplayAll extends HttpServlet{
 
 	@Override
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		doPost(req, resp);
+	}
+	
+	
+	@Override
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		PrintWriter pw=resp.getWriter();
 		try {
 			Class.forName("com.mysql.cj.jdbc.Driver");

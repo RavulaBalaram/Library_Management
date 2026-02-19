@@ -18,8 +18,14 @@ import javax.servlet.http.HttpSession;
 @WebServlet("/updatehrcon")
 public class Hr_Update_Conform extends HttpServlet{
 
+	
 	@Override
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		doPost(req, resp);
+	}
+	
+	@Override
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		
 		HttpSession session=req.getSession();
 		int id=(int)session.getAttribute("hrid");
@@ -50,7 +56,8 @@ public class Hr_Update_Conform extends HttpServlet{
 			
 			
 			if(rs>=0) {
-				resp.sendRedirect("profile");
+				RequestDispatcher dispatcher=req.getRequestDispatcher("profile");
+				dispatcher.forward(req, resp);
 				
 			}
 			

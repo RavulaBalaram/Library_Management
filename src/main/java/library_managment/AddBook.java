@@ -16,9 +16,14 @@ import javax.servlet.http.HttpServletResponse;
 
 @WebServlet("/addbook")
 public class AddBook extends HttpServlet{
-
+	
 	@Override
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		doPost(req, resp);
+	}
+
+	@Override
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		String bookName=req.getParameter("bookname");
 		String author=req.getParameter("author");
 		int pages=Integer.parseInt(req.getParameter("pages"));

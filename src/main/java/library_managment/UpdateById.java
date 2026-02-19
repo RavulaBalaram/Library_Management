@@ -43,7 +43,7 @@ public class UpdateById extends HttpServlet{
 				
 				pw.println("<html><body>"
 						+ "<h2>Book Details</h2>"
-						+ "<form action='updateconform' method='get'>"
+						+ "<form action='updateconform' method='post'>"
 						+ "<table>");
 				pw.println("<tr><th>Id</th><td><input type='number' name='id' value='"+id1+"'></td></tr>");
 				pw.println("<tr><th>Name</th><td><input type='text'  name='nm' value='"+name+"'></td></tr>");

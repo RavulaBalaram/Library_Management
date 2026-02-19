@@ -14,6 +14,11 @@ import javax.servlet.http.HttpSession;
 public class Hr_Update extends HttpServlet{
 
 	@Override
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+		doGet(req, resp);
+	}
+	
+	@Override
 	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 		
 		HttpSession session=req.getSession();
@@ -65,7 +70,7 @@ public class Hr_Update extends HttpServlet{
 
 		pw.println("<div class='card'>");
 		pw.println("<h2>Librarian Details</h2>");
-		pw.println("<form action='updatehrcon' method='get'");
+		pw.println("<form action='updatehrcon' method='post' ");
 		pw.println("<div class='row'><span class='label'>ID:</span> <input type='text'  value='" + id + "' readonly='readonly'</div>");
 		pw.println("<div class='row'><span class='label'>Name:</span> <input type='text' name='name' value='" + name + "'</div>");
 		pw.println("<div class='row'><span class='label'>Email:</span> <input type='email' name='mail' value='" + email + "'</div>");

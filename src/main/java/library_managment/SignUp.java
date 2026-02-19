@@ -18,7 +18,7 @@ import javax.servlet.http.HttpServletResponse;
 public class SignUp extends HttpServlet{
 	
 	@Override
-	protected void doGet(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
+	protected void doPost(HttpServletRequest req, HttpServletResponse resp) throws ServletException, IOException {
 	
 		String name=req.getParameter("name");
 		String mail=req.getParameter("email");
@@ -36,7 +36,8 @@ public class SignUp extends HttpServlet{
 			ps.setString(5, password);
 			int res=ps.executeUpdate();
 			if(res>0) {
-				resp.sendRedirect("login.html");
+				RequestDispatcher dispatcher=req.getRequestDispatcher("login.html");
+				dispatcher.forward(req, resp);
 			}
 			else {
 				printWriter.println("<html><body><h1>Something Went Wrong try again...</h1></body></html>");
